@@ -1,0 +1,226 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Red Hat Text", sans-serif;
+    font-style: normal;
+}
+
+#container > section{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("images/desktop/image-header.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#container > section > header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+#container > section > header > nav a{
+    text-decoration: none;
+    margin-right: 23px;
+    color:  hsl(0, 100%, 100%);
+}
+#container > section > header > nav a + button{
+    padding: 12px 22px;
+    border: none;
+    border-radius: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: all 2s;
+}
+
+#container > section > header > nav a + button:hover{
+    color: white;
+    background-color: hsl(210, 4%, 67%);
+    cursor: pointer;
+}
+#container > section > h1{
+    text-align: center;
+    text-transform: uppercase;
+    color: hsl(0, 100%, 100%);
+    margin-top: 50px;
+    font-size: 60px;
+    letter-spacing: 10px;
+}
+#container > section > img{
+    margin: 50px auto;
+    display: block;
+}
+
+#container > main > div > section{
+    display: flex;
+}
+#container > main > div > section > nav{
+    width: 50%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#egg{
+    background-image: url(images/desktop/image-transform.jpg);
+    background-position: center;
+}
+#cup{
+    background-image: url(images/desktop/image-stand-out.jpg);
+    background-position: center;
+}
+#container > main > div > section > nav > article{
+    width: 60%;
+}
+#container > main > div > section > nav > article h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+#container > main > div > section > nav > article > p{
+    color: hsl(210, 4%, 67%);
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+#container > main > div > section > nav > article > span{
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+.yellow{
+    border-bottom: 5px solid  hsl(51, 100%, 49%);
+}
+.pink{
+    border-bottom: 5px solid  hsl(7, 99%, 70%);
+}
+
+#container > main > div > section > nav#graphic{
+    background-image: url(images/desktop/image-graphic-design.jpg);
+    align-items: end;
+    text-align: center;
+}
+#container > main > div > section > nav#graphic > div > h2,
+#container > main > div > section > nav#photography, div, h2
+{
+    color: hsl(167, 40%, 24%);
+    margin-bottom: 20px;
+}
+#container > main > div > section > nav#graphic > div > p,
+#container > main > div > section > nav#photography > div > p
+{
+    color: hsl(167, 40%, 24%);
+    line-height: 25px;
+}
+#container > main > div > section > nav#photography{
+    background-image: url(images/desktop/image-photography.jpg);
+    align-items: end;
+    text-align: center;
+}
+#container > main > div > section > nav > div{
+    width: 50%;
+    margin-bottom: 30px;
+}
+#container > main > section > h1{
+    color: hsl(210, 4%, 67%);
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+#container > main > section > article{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+#container > main > section > article > nav{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+#container > main > section > article > nav > img{
+    width: 50px;
+    border-radius: 100px;
+    margin-bottom: 40px;
+}
+#container > main > section > article > nav > p{
+    color: hsl(212, 27%, 19%);
+    line-height: 25px;
+    margin-bottom: 50px;
+}
+#container > main > section > article > nav > h4{
+    color: black;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+#container > main > section > article > nav > li{
+    list-style-type: none;
+    color: hsl(210, 4%, 67%);
+}
+#container > main > nav{
+    display: flex;
+    margin-top: 100px;
+}
+#container > main > nav > img{
+    width: 25%;
+}
+
+#container > footer{
+    width: 100%;
+    min-height: 40vh;
+    background-color: hsl(167, 34%, 41%);
+    display: flex;
+    flex-direction:  column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+footer > nav > a{
+    margin-right: 10px;
+    color: hsl(167, 40%, 24%);
+    text-decoration: none;
+    &:hover{
+        color: white;
+
+    }
+}
+footer > div img{
+    margin-right: 10px;
+}
+#hamburger{
+    display: none;
+}
+@media screen and (max-width: 800px) {
+    #container > section > header > nav{
+        display: none;
+    }
+    #hamburger{
+        display: inline-block;
+    }
+    #container > section > h1{
+        font-size: 40px;
+    }
+    #container > main > div > section{
+        flex-direction: column-reverse;
+    }
+    #container > main > div > section > nav{
+        width: 100%;
+    }
+    #container > main > div > section.second{
+        flex-direction: column;
+    }
+    #container > main > section > article{
+        flex-direction:  column;
+        align-items: center;
+    }
+    #container > main > section > article > nav{
+        width: 50%;
+    }
+    #container > main > nav{
+        flex-wrap: wrap;
+    }
+    #container > main > nav > img{
+        width: 50%;
+    }
+}
